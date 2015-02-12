@@ -1,4 +1,6 @@
 # Text Mode  
+
+## What is Text Mode?
 Text Mode allows you to use a text file (.txt) instead of having to input each student's name manually. However the text file must be formatted in a specific way.
 
 ## Formatting  
